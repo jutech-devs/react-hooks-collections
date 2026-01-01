@@ -1,0 +1,59 @@
+{
+  "name": "@jutech-devs/hooks",
+  "version": "2.0.0",
+  "description": "The ultimate collection of 30+ production-ready React hooks for modern web development",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "typescript",
+    "utilities",
+    "ui",
+    "forms",
+    "validation",
+    "fetch",
+    "dark-mode",
+    "responsive",
+    "clipboard",
+    "keyboard",
+    "intersection-observer",
+    "webrtc",
+    "websocket",
+    "camera",
+    "geolocation",
+    "speech-recognition",
+    "file-upload",
+    "animation",
+    "spring",
+    "web-workers",
+    "notifications",
+    "battery",
+    "network",
+    "performance",
+    "virtual-list",
+    "drag-drop"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.3.1",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/react": "^18.3.27",
+    "rollup": "^4.54.0",
+    "typescript": "^5.9.3"
+  }
+}
